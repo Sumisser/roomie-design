@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiHome } from 'react-icons/hi';
+import { HiHome } from "react-icons/hi";
 
-import { IDisplayHouseRecommendCard } from '../types';
+import { IDisplayHouseRecommendCard } from "../types";
 
 interface IHouseRecommendCardProps {
   payload: IDisplayHouseRecommendCard;
@@ -26,7 +26,7 @@ const HouseRecommendCard: React.FC<IHouseRecommendCardProps> = ({ payload }) => 
   // 展示用标题：优先使用 title，为空则使用 subTitle 兜底
   const displayTitle = title || subTitle;
 
-  const hasPrice = totalPrice && totalPrice !== '0-0' && totalPrice !== '0';
+  const hasPrice = totalPrice && totalPrice !== "0-0" && totalPrice !== "0";
   const hasPics = picList && picList.length > 0;
 
   // 最多显示3张图片

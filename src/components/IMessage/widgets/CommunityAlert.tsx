@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { BsBuilding, BsGeoAlt, BsHouseDoor, BsImage, BsMegaphone } from 'react-icons/bs';
+import { BsBuilding, BsGeoAlt, BsHouseDoor, BsImage, BsMegaphone } from "react-icons/bs";
 
-import { ICommunityAlertPayload, ICommunityCardPayload } from '../types';
+import { ICommunityAlertPayload, ICommunityCardPayload } from "../types";
 
 // 小区推送提醒组件 - 纯展示
 const CommunityAlert: React.FC<{ payload: ICommunityAlertPayload }> = ({ payload }) => {
@@ -51,8 +51,8 @@ const CommunityAlert: React.FC<{ payload: ICommunityAlertPayload }> = ({ payload
         ) : (
           <img
             src={communityData?.communityImageUrl}
-            alt={communityData?.communityTitle || '小区图片'}
-            className={`h-full w-full object-cover ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+            alt={communityData?.communityTitle || "小区图片"}
+            className={`h-full w-full object-cover ${isLoading ? "opacity-0" : "opacity-100"}`}
             onLoad={() => setIsLoading(false)}
             onError={handleImageError}
           />

@@ -42,7 +42,9 @@ export const LongText: Story = {
       recommendReason: "这是一段非常长的推荐理由。".repeat(5),
       totalPrice: "1285",
       totalPriceUnit: "万",
-      picList: ["https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=400&q=80"],
+      picList: [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=400&q=80",
+      ],
     } as any,
   },
 };

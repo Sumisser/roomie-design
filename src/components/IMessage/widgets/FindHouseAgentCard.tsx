@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiUser } from 'react-icons/hi';
+import { HiUser } from "react-icons/hi";
 
-import { IDisplayFindHouseAgentCard } from '../types';
+import { IDisplayFindHouseAgentCard } from "../types";
 
 interface IFindHouseAgentCardProps {
   payload: IDisplayFindHouseAgentCard;

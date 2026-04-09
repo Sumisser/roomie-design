@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiPhotograph } from 'react-icons/hi';
+import { HiPhotograph } from "react-icons/hi";
 
-import { IDisplayDynamicCard } from '../types';
+import { IDisplayDynamicCard } from "../types";
 
 interface IDynamicCardProps {
   payload: IDisplayDynamicCard;

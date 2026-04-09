@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiUser } from 'react-icons/hi';
+import { HiUser } from "react-icons/hi";
 
-import { IDisplayButlerCard } from '../types';
+import { IDisplayButlerCard } from "../types";
 
 interface IButlerCardProps {
   payload: IDisplayButlerCard;
@@ -29,7 +29,7 @@ const ButlerCard: React.FC<IButlerCardProps> = ({ payload }) => {
         className="relative bg-cover bg-center bg-no-repeat p-4 pb-2"
         style={{
           backgroundImage: coverPic ? `url(${coverPic})` : undefined,
-          background: !coverPic ? 'linear-gradient(180deg, #FFF5EB 0%, #FFFFFF 100%)' : undefined,
+          background: !coverPic ? "linear-gradient(180deg, #FFF5EB 0%, #FFFFFF 100%)" : undefined,
         }}
       >
         <div className="flex items-start gap-3">

@@ -1,15 +1,15 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiHome } from 'react-icons/hi';
+import { HiHome } from "react-icons/hi";
 
-import { IDisplayCompactCard } from '../types';
+import { IDisplayCompactCard } from "../types";
 
 interface ICompactCardProps {
   payload: IDisplayCompactCard;
 }
 
 // 图片 CDN 前缀
-const CDN_PREFIX = 'https://ke-image.ljcdn.com';
+const CDN_PREFIX = "https://ke-image.ljcdn.com";
 
 /**
  * 1021: 简约卡片
@@ -32,7 +32,7 @@ const CompactCard: React.FC<ICompactCardProps> = ({ payload }) => {
 
   // 处理图片 URL
   const getImageUrl = (pic: string) => {
-    return pic.startsWith('http') ? pic : `${CDN_PREFIX}${pic}`;
+    return pic.startsWith("http") ? pic : `${CDN_PREFIX}${pic}`;
   };
 
   // 计算堆叠区域宽度
@@ -86,7 +86,7 @@ const CompactCard: React.FC<ICompactCardProps> = ({ payload }) => {
         {payload.houseCodes && payload.houseCodes.length > 0 && (
           <div className="flex items-start gap-1 text-[10px] text-gray-500">
             <span className="flex-shrink-0 leading-relaxed">ID:</span>
-            <span className="break-all leading-relaxed">{payload.houseCodes.join('、')}</span>
+            <span className="break-all leading-relaxed">{payload.houseCodes.join("、")}</span>
           </div>
         )}
       </div>

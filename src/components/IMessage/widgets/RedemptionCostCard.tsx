@@ -1,6 +1,6 @@
-import React from 'react';
+import React from "react";
 
-import { IDisplayRedemptionCostCard } from '../types';
+import { IDisplayRedemptionCostCard } from "../types";
 
 interface IRedemptionCostCardProps {
   payload: IDisplayRedemptionCostCard;
@@ -90,7 +90,7 @@ const RedemptionCostCard: React.FC<IRedemptionCostCardProps> = ({ payload }) => 
                 >
                   <span className="mt-1 h-1 w-1 flex-shrink-0 rounded-full bg-gray-400" />
                   <span>
-                    {tip.text.split(tip.highlight || '').map((part, partIdx, arr) => (
+                    {tip.text.split(tip.highlight || "").map((part, partIdx, arr) => (
                       <React.Fragment key={partIdx}>
                         {part}
                         {partIdx < arr.length - 1 && (

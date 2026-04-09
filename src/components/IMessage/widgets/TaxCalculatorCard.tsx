@@ -16,8 +16,7 @@ interface ITaxCalculatorCardProps {
  * style=2: 详情状态（显示完整税费明细）
  */
 const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
-  const { style, header, propertyInfo, sections, actions, disclaimer } =
-    payload;
+  const { style, header, propertyInfo, sections, actions, disclaimer } = payload;
   const styleNum = String(style);
 
   // 房源图片加载状态管理
@@ -46,9 +45,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
 
         {/* 标题和副标题 */}
         <div className="relative z-10">
-          <h3 className="mb-1 text-[16px] font-bold text-gray-900">
-            {header.title}
-          </h3>
+          <h3 className="mb-1 text-[16px] font-bold text-gray-900">{header.title}</h3>
           <p className="max-w-[200px] text-[11px] leading-relaxed text-gray-500">
             {header.subtitle}
           </p>
@@ -63,9 +60,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
             <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-gray-100">
               <HiPlus className="h-6 w-6 text-gray-400" />
             </div>
-            <span className="text-[14px] font-medium text-gray-700">
-              选择目标房源
-            </span>
+            <span className="text-[14px] font-medium text-gray-700">选择目标房源</span>
           </div>
         )}
 
@@ -99,9 +94,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
                     <span className="text-[16px] font-bold text-red-500">
                       {propertyInfo.totalPrice}
                     </span>
-                    <span className="text-[12px] text-red-500">
-                      {propertyInfo.totalUnit}
-                    </span>
+                    <span className="text-[12px] text-red-500">{propertyInfo.totalUnit}</span>
                     <span className="ml-2 text-[11px] text-gray-400">
                       {propertyInfo.avgPrice}
                       {propertyInfo.avgUnit}
@@ -112,9 +105,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
               </div>
             ) : payload.budgetRange ? (
               <div className="rounded-xl bg-gray-50 p-4">
-                <div className="mb-3 text-[13px] font-medium text-gray-700">
-                  预算范围 (万)
-                </div>
+                <div className="mb-3 text-[13px] font-medium text-gray-700">预算范围 (万)</div>
                 <div className="flex items-center gap-2">
                   <div className="flex-1 rounded-md border border-gray-200 bg-white p-2 text-center text-[15px] font-semibold text-gray-900 shadow-sm">
                     {payload.budgetRange.min || 0}
@@ -137,16 +128,12 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
             {propertyInfo && propertyInfo.name ? (
               <div className="mb-4 flex items-center justify-between">
                 <div className="flex-1">
-                  <h4 className="mb-1 text-[14px] font-bold text-gray-900">
-                    {propertyInfo.name}
-                  </h4>
+                  <h4 className="mb-1 text-[14px] font-bold text-gray-900">{propertyInfo.name}</h4>
                   <div className="flex items-baseline gap-1">
                     <span className="text-[20px] font-bold text-gray-900">
                       {propertyInfo.totalPrice}
                     </span>
-                    <span className="text-[14px] text-gray-900">
-                      {propertyInfo.totalUnit}
-                    </span>
+                    <span className="text-[14px] text-gray-900">{propertyInfo.totalUnit}</span>
                     <span className="ml-2 text-[12px] text-gray-400">
                       {propertyInfo.avgPrice}
                       {propertyInfo.avgUnit}
@@ -173,9 +160,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
               </div>
             ) : payload.budgetRange ? (
               <div className="mb-4 rounded-xl bg-gray-50 p-4">
-                <div className="mb-3 text-[13px] font-medium text-gray-700">
-                  预算范围 (万)
-                </div>
+                <div className="mb-3 text-[13px] font-medium text-gray-700">预算范围 (万)</div>
                 <div className="flex items-center gap-2">
                   <div className="flex-1 rounded-md border border-gray-200 bg-white p-2 text-center text-[15px] font-semibold text-gray-900 shadow-sm">
                     {payload.budgetRange.min || 0}
@@ -196,36 +181,23 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
               >
                 {/* 区域标题和总额 */}
                 <div className="mb-3 flex items-center justify-between">
-                  <span className="text-[13px] font-medium text-gray-900">
-                    {section.tip}
-                  </span>
+                  <span className="text-[13px] font-medium text-gray-900">{section.tip}</span>
                   <div className="flex items-baseline gap-0.5">
-                    <span className="text-[18px] font-bold text-gray-900">
-                      {section.value}
-                    </span>
-                    <span className="text-[13px] text-gray-600">
-                      {section.unit}
-                    </span>
+                    <span className="text-[18px] font-bold text-gray-900">{section.value}</span>
+                    <span className="text-[13px] text-gray-600">{section.unit}</span>
                   </div>
                 </div>
 
                 {/* 费用明细项 */}
                 <div className="space-y-2.5">
                   {section.items.map((item) => (
-                    <div
-                      key={item.key}
-                      className="flex items-center justify-between"
-                    >
-                      <span className="text-[12px] text-gray-600">
-                        {item.tip}
-                      </span>
+                    <div key={item.key} className="flex items-center justify-between">
+                      <span className="text-[12px] text-gray-600">{item.tip}</span>
                       <div className="flex items-baseline gap-0.5">
                         <span className="text-[14px] font-semibold text-gray-900">
                           {item.value ?? 0}
                         </span>
-                        <span className="text-[12px] text-gray-600">
-                          {item.unit}
-                        </span>
+                        <span className="text-[12px] text-gray-600">{item.unit}</span>
                       </div>
                     </div>
                   ))}
@@ -261,9 +233,7 @@ const TaxCalculatorCard: React.FC<ITaxCalculatorCardProps> = ({ payload }) => {
       {/* 免责声明（仅 style=2 时显示） */}
       {styleNum === "2" && disclaimer && (
         <div className="border-t border-gray-100 bg-gray-50 px-4 py-3">
-          <p className="text-[11px] leading-relaxed text-gray-400">
-            {disclaimer}
-          </p>
+          <p className="text-[11px] leading-relaxed text-gray-400">{disclaimer}</p>
         </div>
       )}
     </div>

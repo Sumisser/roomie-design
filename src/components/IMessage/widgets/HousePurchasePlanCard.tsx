@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiHome, HiInformationCircle, HiPencil, HiPlus } from 'react-icons/hi';
+import { HiHome, HiInformationCircle, HiPencil, HiPlus } from "react-icons/hi";
 
-import housePlanImg from '@/assets/images/housePlanCalc.png';
+import housePlanImg from "./assets/housePlanCalc.png";
 
-import { IDisplayHousePurchasePlanCard } from '../types';
+import { IDisplayHousePurchasePlanCard } from "../types";
 
 interface IHousePurchasePlanCardProps {
   payload: IDisplayHousePurchasePlanCard;
@@ -35,7 +35,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
       <div
         className="relative h-[100px] overflow-hidden px-4 pt-4"
         style={{
-          background: 'linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%)',
+          background: "linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%)",
         }}
       >
         {/* 右侧装饰图 */}
@@ -57,7 +57,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
       {/* 内容区域 */}
       <div className="bg-white px-4 pb-4 pt-4">
         {/* Style 0: 空状态 */}
-        {styleNum === '0' && (
+        {styleNum === "0" && (
           <>
             {/* 选择目标房源 */}
             <div className="mb-3 flex flex-col items-center justify-center rounded-lg border border-dashed border-gray-300 py-6">
@@ -78,7 +78,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
         )}
 
         {/* Style 1: 填写信息状态 */}
-        {styleNum === '1' && propertyInfo && (
+        {styleNum === "1" && propertyInfo && (
           <>
             {/* 房源卡片 */}
             <div className="mb-3 flex items-center gap-3 rounded-lg bg-gray-50 p-3">
@@ -132,7 +132,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
         )}
 
         {/* Style 2: 结果状态 */}
-        {styleNum === '2' && (
+        {styleNum === "2" && (
           <>
             {/* 房源信息 */}
             {propertyInfo && (
@@ -223,7 +223,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
       {/* 按钮区域 */}
       <div className="bg-white px-4 pb-4">
         {/* Style 2: 显示两个按钮 */}
-        {styleNum === '2' && actions.detailButton ? (
+        {styleNum === "2" && actions.detailButton ? (
           <div className="flex gap-2.5">
             <button className="flex-1 rounded-full border border-gray-200 bg-white py-2.5 text-[13px] font-medium text-gray-700">
               {actions.primaryButton?.text}
@@ -243,7 +243,7 @@ const HousePurchasePlanCard: React.FC<IHousePurchasePlanCardProps> = ({ payload 
       </div>
 
       {/* 免责声明 */}
-      {styleNum === '2' && disclaimer && (
+      {styleNum === "2" && disclaimer && (
         <div className="border-t border-gray-100 bg-gray-50 px-4 py-3">
           <p className="text-[11px] leading-relaxed text-gray-400">{disclaimer}</p>
         </div>

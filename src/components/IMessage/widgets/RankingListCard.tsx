@@ -1,8 +1,8 @@
-import React from 'react';
+import React from "react";
 
-import { HiChevronRight, HiHome } from 'react-icons/hi';
+import { HiChevronRight, HiHome } from "react-icons/hi";
 
-import { IDisplayRankingListCard } from '../types';
+import { IDisplayRankingListCard } from "../types";
 
 interface IRankingListCardProps {
   payload: IDisplayRankingListCard;
@@ -31,7 +31,7 @@ const RankingListCard: React.FC<IRankingListCardProps> = ({ payload }) => {
         style={{
           background: titleArea.coverPic
             ? `url(${titleArea.coverPic}) center/cover no-repeat`
-            : 'linear-gradient(135deg, #FFF5EB 0%, #FFE8D5 100%)',
+            : "linear-gradient(135deg, #FFF5EB 0%, #FFE8D5 100%)",
         }}
       >
         {/* 标题图标 */}
@@ -118,7 +118,7 @@ const RankingListCard: React.FC<IRankingListCardProps> = ({ payload }) => {
       {actionArea && (
         <div className="border-t border-gray-100 px-4 py-3">
           <div className="flex items-center justify-center gap-1 rounded-full border border-gray-200 bg-white py-2 text-[13px] text-gray-600 transition-colors">
-            <span>{actionArea.buttonText.replace(' >', '')}</span>
+            <span>{actionArea.buttonText.replace(" >", "")}</span>
             <HiChevronRight className="h-3.5 w-3.5" />
           </div>
         </div>

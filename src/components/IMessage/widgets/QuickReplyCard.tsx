@@ -1,6 +1,6 @@
-import React from 'react';
+import React from "react";
 
-import { IDisplayQuickReplyCard } from '../types';
+import { IDisplayQuickReplyCard } from "../types";
 
 interface IQuickReplyCardProps {
   payload: IDisplayQuickReplyCard;
@@ -42,12 +42,12 @@ const QuickReplyCard: React.FC<IQuickReplyCardProps> = ({ payload }) => {
             hasBg
               ? {
                   backgroundImage: `url(${bgImageUrl})`,
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center',
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
                 }
               : {
                   background:
-                    'linear-gradient(135deg, rgb(238, 242, 255) 0%, rgb(224, 231, 255) 100%)',
+                    "linear-gradient(135deg, rgb(238, 242, 255) 0%, rgb(224, 231, 255) 100%)",
                 }
           }
         >
@@ -55,7 +55,7 @@ const QuickReplyCard: React.FC<IQuickReplyCardProps> = ({ payload }) => {
           {hasBg && <div className="absolute inset-0 bg-black/25" />}
           <p
             className="relative z-10 px-4 py-3 text-[14px] leading-relaxed"
-            style={{ color: hasBg ? '#FFFFFF' : '#1E1B4B' }}
+            style={{ color: hasBg ? "#FFFFFF" : "#1E1B4B" }}
           >
             {msgContent}
           </p>

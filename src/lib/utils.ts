@@ -5,10 +5,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export const copyText = async (
-  text: string,
-  container?: HTMLElement,
-): Promise<void> => {
+export const copyText = async (text: string, container?: HTMLElement): Promise<void> => {
   try {
     // 优先使用现代的 Clipboard API
     if (navigator.clipboard && window.isSecureContext) {

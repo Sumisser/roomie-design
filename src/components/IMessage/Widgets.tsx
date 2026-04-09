@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { BsExclamationCircle, BsImages, BsInfoCircle } from 'react-icons/bs';
+import { BsExclamationCircle, BsImages, BsInfoCircle } from "react-icons/bs";
 
 import {
   IBusinessAlertPayload,
@@ -13,7 +13,7 @@ import {
   ISimpleLinkCardPayload,
   ISystemHintPayload,
   IUniversalCardPayload,
-} from './types';
+} from "./types";
 
 /**
  * -7: 系统提示消息
@@ -126,7 +126,7 @@ export const GeneralDynamicCard: React.FC<{ payload: IGeneralDynamicCardPayload 
   payload,
 }) => {
   const { desc, push_content } = payload;
-  const displayDesc = desc || push_content || '通用动态卡片消息';
+  const displayDesc = desc || push_content || "通用动态卡片消息";
 
   return (
     <div className="w-fit max-w-[300px] rounded-md border border-gray-100 bg-white p-2.5 shadow-sm">
@@ -140,7 +140,7 @@ export const GeneralDynamicCard: React.FC<{ payload: IGeneralDynamicCardPayload 
  */
 export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ payload }) => {
   const { uiModel, desc } = payload;
-  const subContent = desc?.replace(/\[\[|\]\]/g, '');
+  const subContent = desc?.replace(/\[\[|\]\]/g, "");
 
   // 类型断言以支持扩展字段
   const extendedModel = uiModel as typeof uiModel & {
@@ -157,7 +157,7 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
           贷款计算结果
         </span>
         <h4 className="text-sm font-bold leading-relaxed text-gray-800">
-          {result.title || '计算结果'}
+          {result.title || "计算结果"}
         </h4>
         {result.subTitle && (
           <p className="mt-1 text-xs leading-relaxed text-gray-500">{result.subTitle}</p>
@@ -180,7 +180,7 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
           贷款计算器
         </span>
         <h4 className="text-sm font-bold leading-relaxed text-gray-800">
-          {calc.title || '贷款计算'}
+          {calc.title || "贷款计算"}
         </h4>
         {calc.action?.title && (
           <p className="mt-1 text-xs leading-relaxed text-gray-500">{calc.action.title}</p>
@@ -229,11 +229,11 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
   // 提取嵌套数据 (兼容 uiModel.data)
   let data: any = uiModel;
   if (uiModel.data) {
-    if (typeof uiModel.data === 'string') {
+    if (typeof uiModel.data === "string") {
       try {
         data = JSON.parse(uiModel.data);
       } catch (e) {
-        console.warn('Parse uiModel.data failed', e);
+        console.warn("Parse uiModel.data failed", e);
         data = uiModel;
       }
     } else {
@@ -311,7 +311,7 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
                 className="flex w-full cursor-pointer items-center justify-center rounded-md bg-gradient-to-r from-blue-500 to-blue-600 py-2.5 text-xs font-bold text-white shadow-sm transition-all hover:from-blue-600 hover:to-blue-700 active:scale-[0.98]"
                 onClick={() => {
                   if (calculationBtn?.actionUrl) {
-                    window.open(calculationBtn.actionUrl, '_blank');
+                    window.open(calculationBtn.actionUrl, "_blank");
                   }
                 }}
               >
@@ -325,7 +325,7 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
                 className="flex w-full cursor-pointer items-center justify-center rounded-md border border-gray-200 bg-white py-2.5 text-xs font-bold text-gray-600 shadow-sm transition-all hover:bg-gray-50 hover:text-gray-900 active:scale-[0.98]"
                 onClick={() => {
                   if (addBtn?.actionUrl) {
-                    window.open(addBtn.actionUrl, '_blank');
+                    window.open(addBtn.actionUrl, "_blank");
                   }
                 }}
               >
@@ -445,7 +445,7 @@ export const UniversalCard: React.FC<{ payload: IUniversalCardPayload }> = ({ pa
   }
 
   // Fallback: 如果没有匹配的 uiModel 结构
-  const fallbackDesc = desc || '通用型卡片消息';
+  const fallbackDesc = desc || "通用型卡片消息";
   const displayScheme = (payload as any).scheme || payload.nativeScheme || payload.webScheme;
 
   return (
@@ -507,7 +507,7 @@ export const MenuCard: React.FC<{ payload: any }> = ({ payload }) => {
       <div className="border-b border-gray-50 p-4">
         <div
           className="mb-1 text-sm font-bold leading-snug text-gray-900"
-          dangerouslySetInnerHTML={{ __html: payload.content || '' }}
+          dangerouslySetInnerHTML={{ __html: payload.content || "" }}
         />
         <p className="text-xs text-gray-400">{payload.desc}</p>
       </div>
@@ -606,13 +606,13 @@ export const BusinessAlertCard: React.FC<{ payload: IBusinessAlertPayload }> = (
   let contentData: any = {};
   try {
     contentData =
-      typeof payload.content === 'string' ? JSON.parse(payload.content) : payload.content;
+      typeof payload.content === "string" ? JSON.parse(payload.content) : payload.content;
   } catch {
     contentData = {};
   }
 
   // 从内容中提取最有价值的信息展示
-  const title = contentData?.communityTitle || '业务详情';
+  const title = contentData?.communityTitle || "业务详情";
   const img = contentData?.communityImageUrl;
 
   return (
@@ -658,12 +658,12 @@ export const AiAssistantCard: React.FC<{ payload: any }> = ({ payload }) => {
       }
     }
     // 兜底：使用 desc
-    return ans.desc || '';
+    return ans.desc || "";
   };
 
   // 判断是否为新版房价智能提示卡片（有 tail 或 answer[0].confidence）
   const isPriceCard =
-    payload.tail || payload.type === 'price' || payload.answer?.[0]?.confidence !== undefined;
+    payload.tail || payload.type === "price" || payload.answer?.[0]?.confidence !== undefined;
 
   return (
     <div className="w-[280px] overflow-hidden rounded-md border border-gray-100 bg-white shadow-sm">
@@ -673,7 +673,7 @@ export const AiAssistantCard: React.FC<{ payload: any }> = ({ payload }) => {
           {payload.icon && (
             <img src={payload.icon} className="h-4 w-4 rounded object-cover" alt="ai" />
           )}
-          <span className="text-xs font-bold text-gray-600">{payload.label || '智能助手'}</span>
+          <span className="text-xs font-bold text-gray-600">{payload.label || "智能助手"}</span>
         </div>
         {/* 新版：显示单位说明（tail） */}
         {payload.tail && <span className="text-[10px] text-gray-400">{payload.tail}</span>}
@@ -699,10 +699,10 @@ export const AiAssistantCard: React.FC<{ payload: any }> = ({ payload }) => {
                     <span
                       className={`flex-shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium ${
                         confidence >= 0.9
-                          ? 'bg-green-50 text-green-600'
+                          ? "bg-green-50 text-green-600"
                           : confidence >= 0.7
-                            ? 'bg-yellow-50 text-yellow-600'
-                            : 'bg-gray-50 text-gray-500'
+                          ? "bg-yellow-50 text-yellow-600"
+                          : "bg-gray-50 text-gray-500"
                       }`}
                     >
                       {Math.round(confidence * 100)}%
@@ -751,7 +751,7 @@ export const HouseCard: React.FC<{ payload: IHouseCardPayload }> = ({ payload })
     if (houseHallCount) parts.push(`${houseHallCount}厅`);
     if (area) parts.push(`${area}㎡`);
     if (orientation) parts.push(orientation);
-    return parts.join(' / ');
+    return parts.join(" / ");
   };
 
   const getLine2 = () => {
@@ -761,8 +761,8 @@ export const HouseCard: React.FC<{ payload: IHouseCardPayload }> = ({ payload })
     // 二手房 (类型1) 通常是总价(万)，租房通常是元/月
     const isRent = houseType === 2 || houseType === 3;
     const priceVal = isRent ? price : (price / 10000).toFixed(0);
-    const unit = isRent ? '元/月' : '万';
-    const suffix = isPriceNotOnly === 1 ? '起' : '';
+    const unit = isRent ? "元/月" : "万";
+    const suffix = isPriceNotOnly === 1 ? "起" : "";
 
     return (
       <div className="flex items-baseline gap-0.5 text-red-500">
@@ -775,12 +775,12 @@ export const HouseCard: React.FC<{ payload: IHouseCardPayload }> = ({ payload })
 
   const getTypeLabel = () => {
     const types: Record<number, string> = {
-      1: '二手房',
-      2: '租房',
-      3: '租房',
-      4: '旅居',
+      1: "二手房",
+      2: "租房",
+      3: "租房",
+      4: "旅居",
     };
-    return types[houseType || 1] || '房源';
+    return types[houseType || 1] || "房源";
   };
   return (
     <div className="w-[280px] overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm transition-shadow hover:shadow-md">
@@ -814,7 +814,7 @@ export const HouseCard: React.FC<{ payload: IHouseCardPayload }> = ({ payload })
             {getTypeLabel()}
           </span>
           <span className="text-[10px] text-gray-300">
-            {lineText3 || (payload.desc?.includes('兼容') ? '' : payload.desc)}
+            {lineText3 || (payload.desc?.includes("兼容") ? "" : payload.desc)}
           </span>
         </div>
       </div>
@@ -827,12 +827,12 @@ export const HouseCard: React.FC<{ payload: IHouseCardPayload }> = ({ payload })
  */
 export const OpenDayCard: React.FC<{ payload: any }> = ({ payload }) => {
   const formatTime = (ts: number) => {
-    if (!ts) return '';
+    if (!ts) return "";
     const date = new Date(ts);
     const M = date.getMonth() + 1;
     const D = date.getDate();
-    const h = date.getHours().toString().padStart(2, '0');
-    const m = date.getMinutes().toString().padStart(2, '0');
+    const h = date.getHours().toString().padStart(2, "0");
+    const m = date.getMinutes().toString().padStart(2, "0");
     return `${M}月${D}日 ${h}:${m}`;
   };
 

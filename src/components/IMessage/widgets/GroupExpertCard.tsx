@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiUser } from 'react-icons/hi';
+import { HiUser } from "react-icons/hi";
 
-import { IDisplayGroupExpertCard } from '../types';
+import { IDisplayGroupExpertCard } from "../types";
 
 interface IGroupExpertCardProps {
   payload: IDisplayGroupExpertCard;
@@ -14,7 +14,7 @@ const GroupExpertCard: React.FC<IGroupExpertCardProps> = ({ payload }) => {
   if (!uiModel) return null;
 
   const { avatar, name, tag, brand, shopName } = uiModel;
-  const displayTag = tag || '区域专家';
+  const displayTag = tag || "区域专家";
 
   return (
     <div className="flex w-[320px] flex-col overflow-hidden rounded-xl border border-[#FAEDE1] bg-[#FFF6EB] shadow-sm">

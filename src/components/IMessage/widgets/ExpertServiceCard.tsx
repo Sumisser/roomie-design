@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiUser } from 'react-icons/hi2';
+import { HiUser } from "react-icons/hi2";
 
-import { IDisplayExpertCard } from '../types';
+import { IDisplayExpertCard } from "../types";
 
 interface IExpertServiceCardProps {
   payload: IDisplayExpertCard;

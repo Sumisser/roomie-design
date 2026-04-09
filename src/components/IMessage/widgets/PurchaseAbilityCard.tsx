@@ -14,9 +14,7 @@ interface IPurchaseAbilityCardProps {
  * status=0: 编辑状态（显示占位符）
  * status=1: 结果状态（显示实际值）
  */
-const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
-  payload,
-}) => {
+const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({ payload }) => {
   const {
     title,
     subTitle,
@@ -47,11 +45,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
   // 防御性检查
   if (
     !title ||
-    (!fieldList &&
-      !payload.budgetRange &&
-      !payload.propertyInfo &&
-      !list &&
-      !popInfo)
+    (!fieldList && !payload.budgetRange && !payload.propertyInfo && !list && !popInfo)
   ) {
     return null;
   }
@@ -66,8 +60,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
       <div
         className="relative h-[80px] overflow-hidden px-4 pt-3"
         style={{
-          background:
-            "linear-gradient(135deg, #E8F1FF 0%, #F2F6FF 50%, #F8FAFF 100%)",
+          background: "linear-gradient(135deg, #E8F1FF 0%, #F2F6FF 50%, #F8FAFF 100%)",
         }}
       >
         {/* 右侧装饰图片 */}
@@ -79,12 +72,8 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
 
         {/* 标题和副标题 */}
         <div className="relative z-10">
-          <h3 className="mb-1.5 text-[15px] font-bold leading-tight text-[#2563EB]">
-            {title}
-          </h3>
-          <p className="max-w-[180px] text-[12px] leading-[1.5] text-[#6B7280]">
-            {subTitle}
-          </p>
+          <h3 className="mb-1.5 text-[15px] font-bold leading-tight text-[#2563EB]">{title}</h3>
+          <p className="max-w-[180px] text-[12px] leading-[1.5] text-[#6B7280]">{subTitle}</p>
         </div>
       </div>
 
@@ -92,8 +81,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
       {propertyInfo && propertyInfo.name && (
         <div className="px-4 pt-4">
           <div className="flex items-center gap-3 rounded-lg bg-gray-50 p-3">
-            {imageError[`prop-${propertyInfo.houseCode}`] ||
-            !propertyInfo.thumbnail ? (
+            {imageError[`prop-${propertyInfo.houseCode}`] || !propertyInfo.thumbnail ? (
               <div className="flex h-14 w-14 items-center justify-center rounded bg-gray-200">
                 <HiHome className="h-6 w-6 text-gray-400" />
               </div>
@@ -118,9 +106,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                 <span className="text-[16px] font-bold text-red-500">
                   {propertyInfo.totalPrice}
                 </span>
-                <span className="text-[12px] text-red-500">
-                  {propertyInfo.totalUnit}
-                </span>
+                <span className="text-[12px] text-red-500">{propertyInfo.totalUnit}</span>
                 <span className="ml-2 text-[11px] text-gray-400">
                   {propertyInfo.avgPrice}
                   {propertyInfo.avgUnit}
@@ -170,17 +156,11 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                       key={idx}
                       className="flex flex-col items-center justify-center rounded-lg bg-[#F8FAFF] py-3"
                     >
-                      <span className="mb-0.5 text-[11px] text-[#6B7280]">
-                        {field.name}
-                      </span>
+                      <span className="mb-0.5 text-[11px] text-[#6B7280]">{field.name}</span>
                       <div className="flex items-baseline text-[#2563EB]">
-                        <span className="text-[24px] font-bold">
-                          {field.value}
-                        </span>
+                        <span className="text-[24px] font-bold">{field.value}</span>
                         {field.unit && (
-                          <span className="ml-0.5 text-[14px] font-medium">
-                            {field.unit}
-                          </span>
+                          <span className="ml-0.5 text-[14px] font-medium">{field.unit}</span>
                         )}
                       </div>
                     </div>
@@ -192,17 +172,11 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                       <div className="flex items-center justify-between px-2">
                         {activePlan.secondLevelFieldList.map((field, idx) => (
                           <div key={idx} className="flex flex-col items-center">
-                            <span className="mb-1 text-[11px] text-[#9CA3AF]">
-                              {field.name}
-                            </span>
+                            <span className="mb-1 text-[11px] text-[#9CA3AF]">{field.name}</span>
                             <div className="flex items-baseline text-[#1F2937]">
-                              <span className="text-[16px] font-bold">
-                                {field.value}
-                              </span>
+                              <span className="text-[16px] font-bold">{field.value}</span>
                               {field.unit && (
-                                <span className="ml-0.5 text-[12px]">
-                                  {field.unit}
-                                </span>
+                                <span className="ml-0.5 text-[12px]">{field.unit}</span>
                               )}
                             </div>
                           </div>
@@ -216,13 +190,9 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                       key={idx}
                       className="flex items-center justify-between rounded-lg bg-gray-50 px-3 py-2.5"
                     >
-                      <span className="text-[12px] text-[#6B7280]">
-                        {field.name}
-                      </span>
+                      <span className="text-[12px] text-[#6B7280]">{field.name}</span>
                       <div className="flex items-baseline text-[#1F2937]">
-                        <span className="text-[14px] font-bold">
-                          {field.value}
-                        </span>
+                        <span className="text-[14px] font-bold">{field.value}</span>
                         {field.unit && (
                           <span className="ml-0.5 text-[12px] font-medium text-[#4B5563]">
                             {field.unit}
@@ -246,9 +216,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                 }}
               >
                 {/* 字段名称 */}
-                <span className="mb-2.5 text-[12px] leading-none text-[#9CA3AF]">
-                  {field.name}
-                </span>
+                <span className="mb-2.5 text-[12px] leading-none text-[#9CA3AF]">{field.name}</span>
 
                 {/* 字段值 */}
                 {isResultStatus ? (
@@ -271,14 +239,10 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
                         {field.value}
                       </span>
                     ) : (
-                      <span className="flex-1 text-[18px] leading-none text-[#93C5FD]">
-                        请输入
-                      </span>
+                      <span className="flex-1 text-[18px] leading-none text-[#93C5FD]">请输入</span>
                     )}
                     {field.unit && (
-                      <span className="ml-1 text-[14px] text-[#4B5563]">
-                        {field.unit}
-                      </span>
+                      <span className="ml-1 text-[14px] text-[#4B5563]">{field.unit}</span>
                     )}
                   </div>
                 )}
@@ -287,9 +251,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
           </div>
         ) : payload.budgetRange ? (
           <div className="rounded-xl bg-gray-50 p-4">
-            <div className="mb-3 text-[13px] font-medium text-gray-700">
-              预算范围 (万)
-            </div>
+            <div className="mb-3 text-[13px] font-medium text-gray-700">预算范围 (万)</div>
             <div className="flex items-center gap-2">
               <div className="flex-1 rounded-md border border-gray-200 bg-white p-2 text-center text-[15px] font-semibold text-gray-900 shadow-sm">
                 {payload.budgetRange.min || 0}
@@ -305,9 +267,7 @@ const PurchaseAbilityCard: React.FC<IPurchaseAbilityCardProps> = ({
             <div className="mb-1 text-[14px] font-medium text-gray-800">
               {popInfo.title || "输入信息"}
             </div>
-            <div className="text-[12px] text-gray-500">
-              点击下方按钮开始测算
-            </div>
+            <div className="text-[12px] text-gray-500">点击下方按钮开始测算</div>
           </div>
         ) : null}
       </div>

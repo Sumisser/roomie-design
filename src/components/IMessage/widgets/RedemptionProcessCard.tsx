@@ -1,8 +1,8 @@
-import React from 'react';
+import React from "react";
 
-import { HiChevronRight, HiDocumentText } from 'react-icons/hi2';
+import { HiChevronRight, HiDocumentText } from "react-icons/hi2";
 
-import { IDisplayRedemptionProcessCard } from '../types';
+import { IDisplayRedemptionProcessCard } from "../types";
 
 interface IRedemptionProcessCardProps {
   payload: IDisplayRedemptionProcessCard;
@@ -28,10 +28,10 @@ const RedemptionProcessCard: React.FC<IRedemptionProcessCardProps> = ({ payload 
           <div className="flex flex-col gap-2.5">
             <div className="flex items-center justify-between rounded-lg bg-gray-50 p-2.5">
               <span className="text-[13px] font-medium text-gray-900">
-                {bankKey || '房屋贷款银行'} <span className="text-red-500">*</span>
+                {bankKey || "房屋贷款银行"} <span className="text-red-500">*</span>
               </span>
               <div className="flex items-center gap-1 text-xs text-gray-500">
-                <span className="max-w-[140px] truncate">{bankValue || '去选择'}</span>
+                <span className="max-w-[140px] truncate">{bankValue || "去选择"}</span>
                 <HiChevronRight className="h-3.5 w-3.5" />
               </div>
             </div>
@@ -39,10 +39,10 @@ const RedemptionProcessCard: React.FC<IRedemptionProcessCardProps> = ({ payload 
             {(status === 1 || bankBranchKey) && (
               <div className="flex items-center justify-between rounded-lg bg-gray-50 p-2.5">
                 <span className="text-[13px] font-medium text-gray-900">
-                  {bankBranchKey || '支行名称'}
+                  {bankBranchKey || "支行名称"}
                 </span>
                 <div className="flex items-center gap-1 text-xs text-gray-500">
-                  <span className="max-w-[140px] truncate">{bankBranchValue || '去选择'}</span>
+                  <span className="max-w-[140px] truncate">{bankBranchValue || "去选择"}</span>
                   <HiChevronRight className="h-3.5 w-3.5" />
                 </div>
               </div>

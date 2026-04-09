@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { BsBuilding, BsImage } from 'react-icons/bs';
+import { BsBuilding, BsImage } from "react-icons/bs";
 
-import { IBuildingCardPayload } from '../types';
+import { IBuildingCardPayload } from "../types";
 
 // 房源卡片组件 - 纯展示
 const BuildingCard: React.FC<{ payload: IBuildingCardPayload }> = ({ payload }) => {
@@ -31,8 +31,8 @@ const BuildingCard: React.FC<{ payload: IBuildingCardPayload }> = ({ payload }) 
         ) : (
           <img
             src={payload.buildingImgUrl}
-            alt={payload.buildingName || '房源图片'}
-            className={`h-full w-full object-cover ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+            alt={payload.buildingName || "房源图片"}
+            className={`h-full w-full object-cover ${isLoading ? "opacity-0" : "opacity-100"}`}
             onLoad={() => setIsLoading(false)}
             onError={handleImageError}
           />

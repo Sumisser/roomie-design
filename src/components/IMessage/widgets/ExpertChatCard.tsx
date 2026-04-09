@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiUser } from 'react-icons/hi';
+import { HiUser } from "react-icons/hi";
 
-import { IDisplayExpertChatCard } from '../types';
+import { IDisplayExpertChatCard } from "../types";
 
 interface IExpertChatCardProps {
   payload: IDisplayExpertChatCard;
@@ -15,7 +15,7 @@ const parseColor = (color?: string, defaultColor?: string) => {
   if (!color) return defaultColor;
   let parsedColor = color;
   // 如果是 #AARRGGBB (9字符)，转换为 #RRGGBBAA
-  if (color.startsWith('#') && color.length === 9) {
+  if (color.startsWith("#") && color.length === 9) {
     const alpha = color.substring(1, 3);
     const rgb = color.substring(3, 9);
     parsedColor = `#${rgb}${alpha}`;
@@ -34,7 +34,7 @@ const ReplyArrowIcon = ({ color }: { color?: string }) => (
     strokeLinecap="round"
     strokeLinejoin="round"
     className="h-[14px] w-[14px] flex-shrink-0"
-    style={{ color: color || '#222222' }}
+    style={{ color: color || "#222222" }}
   >
     <polyline points="9 14 4 9 9 4" />
     <path d="M20 20v-7a4 4 0 0 0-4-4H4" />
@@ -64,7 +64,7 @@ const ExpertChatCard: React.FC<IExpertChatCardProps> = ({ payload }) => {
             src={avatar}
             alt={title}
             className={`absolute z-20 object-contain drop-shadow-sm transition-all ${
-              bgImageUrl ? 'left-6 top-[-16px] h-[68px]' : 'left-2 top-[-30px] h-[64px]'
+              bgImageUrl ? "left-6 top-[-16px] h-[68px]" : "left-2 top-[-30px] h-[64px]"
             }`}
             onError={() => setAvatarError(true)}
           />
@@ -76,21 +76,23 @@ const ExpertChatCard: React.FC<IExpertChatCardProps> = ({ payload }) => {
 
         {/* 卡片背景 */}
         <div
-          className={`relative ${!bgImageUrl ? 'overflow-hidden rounded-[16px] border border-transparent shadow-sm' : ''}`}
+          className={`relative ${
+            !bgImageUrl ? "overflow-hidden rounded-[16px] border border-transparent shadow-sm" : ""
+          }`}
           style={{
-            backgroundColor: bgImageUrl ? 'transparent' : '#e8c6a5',
+            backgroundColor: bgImageUrl ? "transparent" : "#e8c6a5",
             backgroundImage: bgImageUrl ? `url(${bgImageUrl})` : undefined,
-            backgroundSize: '100% 100%',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
+            backgroundSize: "100% 100%",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
             // 给背景图自身带有的透明 padding 留出空间
-            padding: bgImageUrl ? '8px 12px 14px 12px' : '0',
+            padding: bgImageUrl ? "8px 12px 14px 12px" : "0",
           }}
         >
           {/* 标题 */}
           <div className="flex h-[44px] items-center pl-[88px]">
             <span
-              style={{ color: parseColor(titleColor, '#FFFFFF') }}
+              style={{ color: parseColor(titleColor, "#FFFFFF") }}
               className="mt-3 text-[15px] font-bold drop-shadow-sm"
             >
               {title}
@@ -109,8 +111,8 @@ const ExpertChatCard: React.FC<IExpertChatCardProps> = ({ payload }) => {
                       key={idx}
                       className="rounded px-1.5 py-[3px] text-[11px] font-medium leading-none"
                       style={{
-                        backgroundColor: parseColor(tag.bgColor, '#FAF3EE'),
-                        color: parseColor(tag.textColor, '#B68A65'),
+                        backgroundColor: parseColor(tag.bgColor, "#FAF3EE"),
+                        color: parseColor(tag.textColor, "#B68A65"),
                       }}
                     >
                       {tag.text}
@@ -126,7 +128,7 @@ const ExpertChatCard: React.FC<IExpertChatCardProps> = ({ payload }) => {
                   <p
                     key={idx}
                     className="text-[13px] leading-relaxed"
-                    style={{ color: parseColor(feature.textColor, '#222222') }}
+                    style={{ color: parseColor(feature.textColor, "#222222") }}
                   >
                     {feature.text}
                   </p>
@@ -141,7 +143,7 @@ const ExpertChatCard: React.FC<IExpertChatCardProps> = ({ payload }) => {
       {quickActions && quickActions.length > 0 && (
         <div className="flex flex-col gap-2 pl-3">
           {quickActions.map((action, idx) => {
-            const btnColor = parseColor(action.textColor, '#222222');
+            const btnColor = parseColor(action.textColor, "#222222");
             return (
               <div
                 key={idx}

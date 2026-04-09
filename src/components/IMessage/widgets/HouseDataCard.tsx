@@ -70,9 +70,7 @@ const HouseDataCard: React.FC<IHouseDataCardProps> = ({ payload }) => {
           <div className="mb-1 truncate text-[16px] font-medium leading-[1.3] text-[#222222]">
             {title}
           </div>
-          <div className="truncate text-[12px] text-[#999999] opacity-80">
-            {subTitle}
-          </div>
+          <div className="truncate text-[12px] text-[#999999] opacity-80">{subTitle}</div>
 
           {houseCode && (
             <div
@@ -90,12 +88,8 @@ const HouseDataCard: React.FC<IHouseDataCardProps> = ({ payload }) => {
           )}
 
           <div className="mt-auto flex items-baseline gap-[2px]">
-            <span className="text-[18px] font-bold text-[#F14B3B]">
-              {price}
-            </span>
-            <span className="text-[11px] font-bold text-[#F14B3B]">
-              {rentPriceUnit || "元/月"}
-            </span>
+            <span className="text-[18px] font-bold text-[#F14B3B]">{price}</span>
+            <span className="text-[11px] font-bold text-[#F14B3B]">{rentPriceUnit || "元/月"}</span>
             {originalPrice && (
               <span className="ml-[6px] text-[12px] font-medium text-[#C4C4C4] line-through decoration-[#DBDBDB]">
                 {originalPrice}

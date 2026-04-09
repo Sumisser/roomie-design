@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { BsBuilding, BsGeoAlt, BsHouseDoor, BsImage } from 'react-icons/bs';
+import { BsBuilding, BsGeoAlt, BsHouseDoor, BsImage } from "react-icons/bs";
 
-import { ICommunityCardPayload } from '../types';
+import { ICommunityCardPayload } from "../types";
 
 // 小区卡片组件 - 纯展示
 const CommunityCard: React.FC<{ payload: ICommunityCardPayload }> = ({ payload }) => {
@@ -31,8 +31,8 @@ const CommunityCard: React.FC<{ payload: ICommunityCardPayload }> = ({ payload }
         ) : (
           <img
             src={payload.communityImageUrl}
-            alt={payload.communityTitle || '小区图片'}
-            className={`h-full w-full object-cover ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+            alt={payload.communityTitle || "小区图片"}
+            className={`h-full w-full object-cover ${isLoading ? "opacity-0" : "opacity-100"}`}
             onLoad={() => setIsLoading(false)}
             onError={handleImageError}
           />

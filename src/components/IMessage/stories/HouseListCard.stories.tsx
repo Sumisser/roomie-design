@@ -25,7 +25,8 @@ export const Standard: Story = {
           totalPrice: "1580",
           totalPriceUnit: "万",
           houseCode: "BJ001",
-          coverPic: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=80",
+          coverPic:
+            "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=80",
         },
         {
           title: "万科翡翠书院 南北通透",
@@ -33,7 +34,8 @@ export const Standard: Story = {
           totalPrice: "2100",
           totalPriceUnit: "万",
           houseCode: "BJ002",
-          coverPic: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=300&q=80",
+          coverPic:
+            "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=300&q=80",
         },
       ],
       actionArea: {

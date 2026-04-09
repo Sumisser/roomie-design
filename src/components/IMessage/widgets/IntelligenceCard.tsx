@@ -21,10 +21,7 @@ const SparkleIcon = () => (
     xmlns="http://www.w3.org/2000/svg"
     className="mr-1 inline-block shrink-0"
   >
-    <path
-      d="M7 0L8.2 4.8L13 6L8.2 7.2L7 12L5.8 7.2L1 6L5.8 4.8L7 0Z"
-      fill="#7186F0"
-    />
+    <path d="M7 0L8.2 4.8L13 6L8.2 7.2L7 12L5.8 7.2L1 6L5.8 4.8L7 0Z" fill="#7186F0" />
     <path
       d="M10.5 9.5L11.2 11.2L13 12L11.2 12.8L10.5 14.5L9.8 12.8L8 12L9.8 11.2L10.5 9.5Z"
       fill="#A7B7FB"
@@ -41,11 +38,7 @@ const IntelligenceCard: React.FC<IIntelligenceCardProps> = ({ payload }) => {
   return (
     <div className="relative w-[340px]">
       <div className="relative rounded-[16px] border border-[#E9E4FC] bg-[linear-gradient(180deg,#FBFBFF_0%,#FFFFFF_100px)] px-4 pb-2 pt-4 shadow-[0_2px_12px_rgba(40,40,120,0.03)] selection:bg-[#7186F0] selection:text-white">
-        {topDesc && (
-          <div className="mb-4 text-[14px] font-medium text-[#222222]">
-            {topDesc}
-          </div>
-        )}
+        {topDesc && <div className="mb-4 text-[14px] font-medium text-[#222222]">{topDesc}</div>}
 
         <div className="flex flex-col">
           {intelligenceInfo?.map((info, index) => {
@@ -54,9 +47,7 @@ const IntelligenceCard: React.FC<IIntelligenceCardProps> = ({ payload }) => {
               <div
                 key={index}
                 className={`flex flex-col ${
-                  isLast
-                    ? ""
-                    : "mb-4 border-b border-dashed border-[#F0F0F0] pb-4"
+                  isLast ? "" : "mb-4 border-b border-dashed border-[#F0F0F0] pb-4"
                 }`}
               >
                 {/* 小区名称 */}

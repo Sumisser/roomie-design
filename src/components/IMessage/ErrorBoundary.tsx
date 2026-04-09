@@ -20,10 +20,7 @@ interface ErrorBoundaryState {
  * 高级错误边界组件
  * 提供符合项目审美的降级 UI，支持局部隔离渲染错误
  */
-export class ErrorBoundary extends React.Component<
-  ErrorBoundaryProps,
-  ErrorBoundaryState
-> {
+export class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundaryState> {
   constructor(props: ErrorBoundaryProps) {
     super(props);
     this.state = {
@@ -55,13 +52,10 @@ export class ErrorBoundary extends React.Component<
     if (this.state.hasError) {
       if (this.props.fallback) {
         if (React.isValidElement(this.props.fallback)) {
-          return React.cloneElement(
-            this.props.fallback as React.ReactElement<any>,
-            {
-              error: this.state.error,
-              onReset: this.handleReset,
-            },
-          );
+          return React.cloneElement(this.props.fallback as React.ReactElement<any>, {
+            error: this.state.error,
+            onReset: this.handleReset,
+          });
         }
         return this.props.fallback;
       }

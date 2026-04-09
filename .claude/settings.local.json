@@ -1,8 +1,5 @@
 {
   "permissions": {
-    "allow": [
-      "Bash(npx tsc:*)",
-      "Bash(pnpm storybook:*)"
-    ]
+    "allow": ["Bash(npx tsc:*)", "Bash(pnpm storybook:*)"]
   }
 }

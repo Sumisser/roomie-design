@@ -115,9 +115,7 @@ const IM_MSG_TYPE_MAP: Record<number, string> = {
 };
 
 // 优化的 IM 消息错误降级 UI
-const MessageErrorFallback: React.FC<{ error?: Error | null }> = ({
-  error,
-}) => {
+const MessageErrorFallback: React.FC<{ error?: Error | null }> = ({ error }) => {
   return (
     <div
       role="status"
@@ -128,9 +126,7 @@ const MessageErrorFallback: React.FC<{ error?: Error | null }> = ({
       </div>
 
       <div className="min-w-0 flex-1">
-        <h4 className="text-[13px] font-medium text-amber-900/70">
-          该消息展示异常
-        </h4>
+        <h4 className="text-[13px] font-medium text-amber-900/70">该消息展示异常</h4>
         {error && (
           <p className="mt-1 max-w-xs break-all text-[10px] text-amber-600/50 opacity-80">
             {error.message}
@@ -169,24 +165,19 @@ const BeiKeImView: React.FC<{
     let contentToParse = parsedMsgContentStr;
     if (
       !contentToParse &&
-      (Number(imMsgType) === 330 ||
-        Number(imMsgType) === 331 ||
-        Number(imMsgType) === 601)
+      (Number(imMsgType) === 330 || Number(imMsgType) === 331 || Number(imMsgType) === 601)
     ) {
       contentToParse = msgPayload;
     }
 
     if (contentToParse) {
       const parsed =
-        typeof contentToParse === "string"
-          ? JSON.parse(contentToParse)
-          : contentToParse;
+        typeof contentToParse === "string" ? JSON.parse(contentToParse) : contentToParse;
 
       // 优先取 content 子字段（实际消息 msgPayload 结构为 { desc, content: "{cardID, uiModel}" }），
       // content 本身可能是 JSON 字符串，需要再次解析；若无 content 则兜底使用 parsed 本身
       const rawContent = parsed.content ?? parsed;
-      const target =
-        typeof rawContent === "string" ? JSON.parse(rawContent) : rawContent;
+      const target = typeof rawContent === "string" ? JSON.parse(rawContent) : rawContent;
 
       // 如果存在 uiModel，将其属性展平到顶层，以兼容 TaxCalculatorCard 等组件的 props 结构
       if (target.uiModel) {
@@ -308,14 +299,10 @@ const BeiKeImView: React.FC<{
         return <BuildingCard payload={parsedPayload as IBuildingCardPayload} />;
 
       case BeiKeImMsgType.COMMUNITY_CARD:
-        return (
-          <CommunityCard payload={parsedPayload as ICommunityCardPayload} />
-        );
+        return <CommunityCard payload={parsedPayload as ICommunityCardPayload} />;
 
       case BeiKeImMsgType.COMMUNITY_ALERT:
-        return (
-          <CommunityAlert payload={parsedPayload as ICommunityAlertPayload} />
-        );
+        return <CommunityAlert payload={parsedPayload as ICommunityAlertPayload} />;
 
       case BeiKeImMsgType.HOT_SALE_CARD:
         return <HotSaleCard payload={parsedPayload as IHotSaleCardPayload} />;
@@ -324,11 +311,7 @@ const BeiKeImView: React.FC<{
       case 120: // 120 类型可能是直接字符串也可能是JSON
         return (
           <HtmlMessage
-            payload={
-              typeof msgPayload === "string"
-                ? msgPayload
-                : JSON.stringify(msgPayload)
-            }
+            payload={typeof msgPayload === "string" ? msgPayload : JSON.stringify(msgPayload)}
           />
         );
 
@@ -337,68 +320,40 @@ const BeiKeImView: React.FC<{
         return <MenuCard payload={parsedPayload as IMenuCardPayload} />;
 
       case BeiKeImMsgType.GROUP_INVITATION:
-        return (
-          <GroupInvitationCard
-            payload={parsedPayload as IGroupInvitationPayload}
-          />
-        );
+        return <GroupInvitationCard payload={parsedPayload as IGroupInvitationPayload} />;
 
       case BeiKeImMsgType.DECORATION_CARD:
-        return (
-          <DecorationCard payload={parsedPayload as IDecorationCardPayload} />
-        );
+        return <DecorationCard payload={parsedPayload as IDecorationCardPayload} />;
 
       case BeiKeImMsgType.RECOMMENDATION_CARD:
-        return (
-          <RecommendationCard
-            payload={parsedPayload as IRecommendationCardPayload}
-          />
-        );
+        return <RecommendationCard payload={parsedPayload as IRecommendationCardPayload} />;
 
       case BeiKeImMsgType.BUSINESS_ALERT:
-        return (
-          <BusinessAlertCard payload={parsedPayload as IBusinessAlertPayload} />
-        );
+        return <BusinessAlertCard payload={parsedPayload as IBusinessAlertPayload} />;
 
       case BeiKeImMsgType.AI_ASSISTANT:
-        return (
-          <AiAssistantCard payload={parsedPayload as IAiAssistantPayload} />
-        );
+        return <AiAssistantCard payload={parsedPayload as IAiAssistantPayload} />;
 
       case BeiKeImMsgType.MULTI_IMAGE_CARD:
-        return (
-          <MultiImageCard payload={parsedPayload as IMultiImageCardPayload} />
-        );
+        return <MultiImageCard payload={parsedPayload as IMultiImageCardPayload} />;
 
       case BeiKeImMsgType.RICH_TEXT_CARD:
         return <RichTextCard payload={parsedPayload as IRichTextCardPayload} />;
 
       case BeiKeImMsgType.SIMPLE_LINK_CARD:
-        return (
-          <SimpleLinkCard payload={parsedPayload as ISimpleLinkCardPayload} />
-        );
+        return <SimpleLinkCard payload={parsedPayload as ISimpleLinkCardPayload} />;
 
       case BeiKeImMsgType.GENERAL_DYNAMIC_CARD:
-        return (
-          <GeneralDynamicCard
-            payload={parsedPayload as IGeneralDynamicCardPayload}
-          />
-        );
+        return <GeneralDynamicCard payload={parsedPayload as IGeneralDynamicCardPayload} />;
 
       case BeiKeImMsgType.UNIVERSAL_CARD:
-        return (
-          <UniversalCard payload={parsedPayload as IUniversalCardPayload} />
-        );
+        return <UniversalCard payload={parsedPayload as IUniversalCardPayload} />;
 
       case BeiKeImMsgType.SYSTEM_HINT:
         return <SystemHintCard payload={parsedPayload as ISystemHintPayload} />;
 
       case BeiKeImMsgType.CHARACTERIZED_HINT:
-        return (
-          <CharacterizedHintCard
-            payload={parsedPayload as ICharacterizedHintPayload}
-          />
-        );
+        return <CharacterizedHintCard payload={parsedPayload as ICharacterizedHintPayload} />;
 
       default:
         const typeName = IM_MSG_TYPE_MAP[Number(imMsgType)];

@@ -1,10 +1,10 @@
-import * as echarts from 'echarts';
+import * as echarts from "echarts";
 
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from "react";
 
-import { HiChevronRight } from 'react-icons/hi';
+import { HiChevronRight } from "react-icons/hi";
 
-import { IDisplayMarketTrendCard } from '../types';
+import { IDisplayMarketTrendCard } from "../types";
 
 interface IMarketTrendCardProps {
   payload: IDisplayMarketTrendCard;
@@ -40,39 +40,39 @@ const MarketTrendCard: React.FC<IMarketTrendCardProps> = ({ payload }) => {
 
     const option: echarts.EChartsOption = {
       tooltip: {
-        trigger: 'axis',
+        trigger: "axis",
         axisPointer: {
-          type: 'cross',
+          type: "cross",
         },
       },
       legend: {
         data: [lineSeries?.name, barSeries?.name].filter((name): name is string => !!name),
         top: 0,
-        left: 'center',
+        left: "center",
         itemWidth: 12,
         itemHeight: 12,
         textStyle: {
           fontSize: 11,
-          color: '#666',
+          color: "#666",
         },
       },
       grid: {
-        left: '3%',
-        right: '3%',
-        bottom: '3%',
-        top: '45px',
+        left: "3%",
+        right: "3%",
+        bottom: "3%",
+        top: "45px",
         containLabel: true,
       },
       xAxis: {
-        type: 'category',
+        type: "category",
         data: xAxisData,
         axisLabel: {
           fontSize: 10,
-          color: '#999',
+          color: "#999",
         },
         axisLine: {
           lineStyle: {
-            color: '#E5E5E5',
+            color: "#E5E5E5",
           },
         },
         axisTick: {
@@ -82,17 +82,17 @@ const MarketTrendCard: React.FC<IMarketTrendCardProps> = ({ payload }) => {
       yAxis: [
         // 左侧 Y 轴 - 折线图（挂牌均价）
         {
-          type: 'value',
-          position: 'left',
+          type: "value",
+          position: "left",
           axisLabel: {
             fontSize: 10,
-            color: '#999',
+            color: "#999",
             formatter: (value: number) => `${value}`,
           },
           splitLine: {
             lineStyle: {
-              color: '#F0F0F0',
-              type: 'dashed',
+              color: "#F0F0F0",
+              type: "dashed",
             },
           },
           axisLine: {
@@ -106,11 +106,11 @@ const MarketTrendCard: React.FC<IMarketTrendCardProps> = ({ payload }) => {
         },
         // 右侧 Y 轴 - 柱状图（看房人数）
         {
-          type: 'value',
-          position: 'right',
+          type: "value",
+          position: "right",
           axisLabel: {
             fontSize: 10,
-            color: '#999',
+            color: "#999",
           },
           splitLine: {
             show: false,
@@ -131,11 +131,11 @@ const MarketTrendCard: React.FC<IMarketTrendCardProps> = ({ payload }) => {
           ? [
               {
                 name: lineSeries.name,
-                type: 'line' as const,
+                type: "line" as const,
                 data: lineSeries.data,
                 yAxisIndex: 0,
                 smooth: true,
-                symbol: 'circle',
+                symbol: "circle",
                 symbolSize: 6,
                 lineStyle: {
                   color: lineSeries.colorInfo.color,
@@ -160,10 +160,10 @@ const MarketTrendCard: React.FC<IMarketTrendCardProps> = ({ payload }) => {
           ? [
               {
                 name: barSeries.name,
-                type: 'bar' as const,
+                type: "bar" as const,
                 data: barSeries.data,
                 yAxisIndex: 1,
-                barWidth: '40%',
+                barWidth: "40%",
                 itemStyle: {
                   color: barSeries.isGradient
                     ? new echarts.graphic.LinearGradient(0, 0, 0, 1, [

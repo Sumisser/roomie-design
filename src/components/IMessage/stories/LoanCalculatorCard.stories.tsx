@@ -49,9 +49,7 @@ export const ResultPage: Story = {
           {
             title: "等额本息",
             firstLevelField: { name: "每月月供", value: "10,614", unit: "元" },
-            secondLevelFieldList: [
-              { name: "还款总额", value: "382.1", unit: "万" },
-            ],
+            secondLevelFieldList: [{ name: "还款总额", value: "382.1", unit: "万" }],
           },
         ],
       },

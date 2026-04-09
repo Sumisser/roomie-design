@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiChevronDown } from 'react-icons/hi';
+import { HiChevronDown } from "react-icons/hi";
 
-import aiCalcImg from './assets/ai-calc.png';
-import loanResultHeaderImg from './assets/loan-result-decoration.png';
-import { IDisplayLoanCalculatorCard, ILoanField } from '../types';
+import aiCalcImg from "./assets/ai-calc.png";
+import loanResultHeaderImg from "./assets/loan-result-decoration.png";
+import { IDisplayLoanCalculatorCard, ILoanField } from "../types";
 
 interface ILoanCalculatorCardProps {
   payload: IDisplayLoanCalculatorCard;
@@ -21,9 +21,9 @@ const LoanCalculatorCard: React.FC<ILoanCalculatorCardProps> = ({ payload }) => 
     payload;
 
   // Tab切换状态
-  const [activeTab, setActiveTab] = useState<'simple' | 'ai'>(defaultInfoType || 'simple');
+  const [activeTab, setActiveTab] = useState<"simple" | "ai">(defaultInfoType || "simple");
   const [activeResultTab, setActiveResultTab] = useState(
-    calculationResult?.defaultType || calculationResult?.list?.[0]?.value || 'DENG_E_BEN_XI',
+    calculationResult?.defaultType || calculationResult?.list?.[0]?.value || "DENG_E_BEN_XI",
   );
 
   // 如果有计算结果数据，优先显示结果页 (兼容 cardType="info // result" 这种情况)
@@ -46,13 +46,13 @@ const LoanCalculatorCard: React.FC<ILoanCalculatorCardProps> = ({ payload }) => 
         {/* 简单测算 Tab */}
         {simpleCalculation && (
           <button
-            onClick={() => setActiveTab('simple')}
+            onClick={() => setActiveTab("simple")}
             className={`relative px-1 py-1.5 text-[15px] font-semibold transition-all ${
-              activeTab === 'simple' ? 'text-gray-900' : 'text-gray-400 hover:text-gray-600'
+              activeTab === "simple" ? "text-gray-900" : "text-gray-400 hover:text-gray-600"
             }`}
           >
             {simpleCalculation.title}
-            {activeTab === 'simple' && (
+            {activeTab === "simple" && (
               <div className="absolute -bottom-3 left-0 right-0 h-0.5 bg-gray-900" />
             )}
           </button>
@@ -61,16 +61,16 @@ const LoanCalculatorCard: React.FC<ILoanCalculatorCardProps> = ({ payload }) => 
         {/* 智能测算 Tab */}
         {aiCalculation && (
           <button
-            onClick={() => setActiveTab('ai')}
+            onClick={() => setActiveTab("ai")}
             className={`relative flex items-center gap-1.5 px-1 py-1.5 text-[15px] font-semibold transition-all ${
-              activeTab === 'ai' ? 'text-gray-900' : 'text-gray-400 hover:text-gray-600'
+              activeTab === "ai" ? "text-gray-900" : "text-gray-400 hover:text-gray-600"
             }`}
           >
             <span>{aiCalculation.title}</span>
             <span className="rounded-sm bg-blue-500 px-1.5 py-0.5 text-[10px] font-bold leading-none text-white">
               AI
             </span>
-            {activeTab === 'ai' && (
+            {activeTab === "ai" && (
               <div className="absolute -bottom-3 left-0 right-0 h-0.5 bg-gray-900" />
             )}
           </button>
@@ -79,10 +79,10 @@ const LoanCalculatorCard: React.FC<ILoanCalculatorCardProps> = ({ payload }) => 
 
       {/* 内容区域 */}
       <div className="px-4 pb-4 pt-3">
-        {activeTab === 'simple' && simpleCalculation && (
+        {activeTab === "simple" && simpleCalculation && (
           <SimpleCalculationView data={simpleCalculation} />
         )}
-        {activeTab === 'ai' && aiCalculation && <AiCalculationView data={aiCalculation} />}
+        {activeTab === "ai" && aiCalculation && <AiCalculationView data={aiCalculation} />}
       </div>
     </div>
   );
@@ -92,7 +92,7 @@ const LoanCalculatorCard: React.FC<ILoanCalculatorCardProps> = ({ payload }) => 
  * 简单测算视图
  */
 const SimpleCalculationView: React.FC<{
-  data: IDisplayLoanCalculatorCard['simpleCalculation'];
+  data: IDisplayLoanCalculatorCard["simpleCalculation"];
 }> = ({ data }) => {
   // 状态管理：每个字段的值
   const [fieldValues, setFieldValues] = useState<Record<string, string>>(() => {
@@ -130,10 +130,10 @@ const SimpleCalculationView: React.FC<{
   return (
     <div className="space-y-3.5">
       {data.fields.map((field, idx) => {
-        const currentValue = fieldValues[field.fieldKey] || field.value || '';
+        const currentValue = fieldValues[field.fieldKey] || field.value || "";
 
         // Radio类型（单选按钮）
-        if (field.inputType === 'radio') {
+        if (field.inputType === "radio") {
           return (
             <div key={field.fieldKey || idx}>
               <div className="mb-2 flex items-center justify-between">
@@ -157,8 +157,8 @@ const SimpleCalculationView: React.FC<{
                         onClick={() => handleFieldChange(field.fieldKey, option.value)}
                         className={`rounded-full px-3 py-1 text-[12px] font-medium transition-all ${
                           isSelected
-                            ? 'bg-gray-900 text-white'
-                            : 'bg-gray-100 text-gray-500 hover:bg-gray-200'
+                            ? "bg-gray-900 text-white"
+                            : "bg-gray-100 text-gray-500 hover:bg-gray-200"
                         }`}
                       >
                         {option.label}
@@ -183,7 +183,7 @@ const SimpleCalculationView: React.FC<{
                       <div key={`${option.value}-sub`} className="mt-3 grid grid-cols-2 gap-3">
                         {subFields.map((subField, subIdx) => {
                           const subFieldValue =
-                            subFieldValues[subField.fieldKey] || subField.value || '';
+                            subFieldValues[subField.fieldKey] || subField.value || "";
                           return (
                             <div key={subField.fieldKey || subIdx} className="flex flex-col">
                               <div className="mb-1.5 text-[11px] text-gray-500">
@@ -219,7 +219,7 @@ const SimpleCalculationView: React.FC<{
         }
 
         // Select类型（下拉选择）
-        if (field.inputType === 'select' || field.inputType === 'numberSelect') {
+        if (field.inputType === "select" || field.inputType === "numberSelect") {
           return (
             <div key={field.fieldKey || idx}>
               <div className="flex items-center justify-between">
@@ -247,7 +247,7 @@ const SimpleCalculationView: React.FC<{
         }
 
         // NumberInput类型（数字输入）
-        if (field.inputType === 'numberInput') {
+        if (field.inputType === "numberInput") {
           return (
             <div key={field.fieldKey || idx}>
               <div className="mb-1.5 text-[11px] text-gray-500">{field.name}</div>
@@ -281,7 +281,7 @@ const SimpleCalculationView: React.FC<{
 /**
  * 智能测算视图
  */
-const AiCalculationView: React.FC<{ data: IDisplayLoanCalculatorCard['aiCalculation'] }> = ({
+const AiCalculationView: React.FC<{ data: IDisplayLoanCalculatorCard["aiCalculation"] }> = ({
   data,
 }) => {
   if (!data) return null;
@@ -310,10 +310,10 @@ const AiCalculationView: React.FC<{ data: IDisplayLoanCalculatorCard['aiCalculat
  * 计算结果视图
  */
 const ResultView: React.FC<{
-  result: IDisplayLoanCalculatorCard['calculationResult'];
+  result: IDisplayLoanCalculatorCard["calculationResult"];
   activeTab: string;
   onTabChange: (tab: string) => void;
-  questionList?: IDisplayLoanCalculatorCard['questionList'];
+  questionList?: IDisplayLoanCalculatorCard["questionList"];
 }> = ({ result, activeTab, onTabChange, questionList }) => {
   if (!result || !result.list) return null;
 
@@ -327,7 +327,7 @@ const ResultView: React.FC<{
       <div
         className="relative overflow-hidden px-4 pb-0 pt-4"
         style={{
-          background: 'linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%)',
+          background: "linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%)",
         }}
       >
         {/* 背景装饰图 */}
@@ -359,7 +359,7 @@ const ResultView: React.FC<{
                   onTabChange(item.value);
                 }}
                 className={`group relative min-w-[96px] px-2 py-2.5 text-[13px] font-bold tracking-wide transition-colors duration-200 ${
-                  isActive ? 'z-10 text-blue-600' : 'text-gray-500 hover:text-gray-800'
+                  isActive ? "z-10 text-blue-600" : "text-gray-500 hover:text-gray-800"
                 }`}
               >
                 {isActive && (
@@ -418,12 +418,12 @@ const ResultView: React.FC<{
                 style={{
                   color:
                     Number(currentItem.firstLevelField.extraInfo.value) >= 0
-                      ? '#10B981'
-                      : '#EF4444',
+                      ? "#10B981"
+                      : "#EF4444",
                 }}
                 className="font-semibold"
               >
-                {Number(currentItem.firstLevelField.extraInfo.value) >= 0 ? '+' : ''}
+                {Number(currentItem.firstLevelField.extraInfo.value) >= 0 ? "+" : ""}
                 {currentItem.firstLevelField.extraInfo.value}
               </span>
             </div>

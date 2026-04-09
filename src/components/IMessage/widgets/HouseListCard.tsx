@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-import { HiChevronRight, HiHome } from 'react-icons/hi2';
+import { HiChevronRight, HiHome } from "react-icons/hi2";
 
-import { IDisplayHouseListCard } from '../types';
+import { IDisplayHouseListCard } from "../types";
 
 export interface IHouseListCardProps {
   payload: IDisplayHouseListCard;
@@ -29,7 +29,7 @@ const HouseListCard: React.FC<IHouseListCardProps> = ({ payload }) => {
           <div
             key={item.houseCode}
             className={`flex gap-3 pb-3 ${
-              index !== list.length - 1 ? 'mb-3 border-b border-dashed border-gray-100' : ''
+              index !== list.length - 1 ? "mb-3 border-b border-dashed border-gray-100" : ""
             }`}
           >
             {/* 房源图片 */}
