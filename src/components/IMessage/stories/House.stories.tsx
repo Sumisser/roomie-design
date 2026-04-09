@@ -22,7 +22,7 @@ const createPayload = (data: Record<string, unknown>) => JSON.stringify(data);
 export const HouseRecommend_Standard: Story = {
   name: "房源推荐 - 标准",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_RECOMMEND,
@@ -46,7 +46,7 @@ export const HouseRecommend_Standard: Story = {
 export const HouseRecommend_LongReason: Story = {
   name: "房源推荐 - 超长文案",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_RECOMMEND,
@@ -68,7 +68,7 @@ export const HouseRecommend_LongReason: Story = {
 export const HouseRecommend_NoPic: Story = {
   name: "房源推荐 - 无图",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_RECOMMEND,
@@ -91,7 +91,7 @@ export const HouseRecommend_NoPic: Story = {
 export const HouseList: Story = {
   name: "房源列表卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_LIST,
@@ -131,7 +131,7 @@ export const HouseList: Story = {
 export const HouseSimple: Story = {
   name: "房源简单卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_SIMPLE,
@@ -153,7 +153,7 @@ export const HouseSimple: Story = {
 export const RankingList: Story = {
   name: "榜单卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.RANKING_LIST,
@@ -190,7 +190,7 @@ export const RankingList: Story = {
 export const HouseData: Story = {
   name: "房源数据分享卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.HOUSE_DATA_CARD,

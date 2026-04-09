@@ -22,7 +22,7 @@ const createPayload = (data: Record<string, unknown>) => JSON.stringify(data);
 export const MarketTrend: Story = {
   name: "行情卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.MARKET_TREND,
@@ -57,7 +57,7 @@ export const MarketTrend: Story = {
 export const Intelligence: Story = {
   name: "情报卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.INTELLIGENCE_CARD,
@@ -86,7 +86,7 @@ export const Intelligence: Story = {
 export const DynamicCard: Story = {
   name: "动态卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.DYNAMIC_CARD,

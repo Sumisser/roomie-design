@@ -22,7 +22,7 @@ const createPayload = (data: Record<string, unknown>) => JSON.stringify(data);
 export const PurchaseAbility: Story = {
   name: "购房能力评估",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.PURCHASE_ABILITY,
@@ -58,7 +58,7 @@ export const PurchaseAbility: Story = {
 export const LoanCalculator_Info: Story = {
   name: "贷款计算器 - 输入页",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.LOAN_CALCULATOR,
@@ -85,7 +85,7 @@ export const LoanCalculator_Info: Story = {
 export const LoanCalculator_Result: Story = {
   name: "贷款计算器 - 结果页",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.LOAN_CALCULATOR,
@@ -118,7 +118,7 @@ export const LoanCalculator_Result: Story = {
 export const TaxCalculator: Story = {
   name: "税费计算卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.TAX_CALCULATOR,

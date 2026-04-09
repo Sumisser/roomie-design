@@ -143,14 +143,14 @@ const MessageErrorFallback: React.FC<{ error?: Error | null }> = ({
 
 // 贝壳IM消息主组件
 const BeiKeImView: React.FC<{
-  beiKeImCommonMsg?: {
+  content?: {
     imMsgType: number;
     msgPayload: string;
     msgAttr?: string;
     parsedMsgContent?: string;
     pcRedirectUrl?: string;
   };
-}> = ({ beiKeImCommonMsg }) => {
+}> = ({ content: beiKeImCommonMsg }) => {
   if (!beiKeImCommonMsg) {
     return (
       <div className="w-fit overflow-hidden whitespace-pre-wrap break-words break-all rounded-md px-3 py-2 text-[#3D3D3D]">

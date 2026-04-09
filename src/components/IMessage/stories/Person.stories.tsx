@@ -22,7 +22,7 @@ const createPayload = (data: Record<string, unknown>) => JSON.stringify(data);
 export const Butler: Story = {
   name: "管家卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.BUTLER_CARD,
@@ -43,7 +43,7 @@ export const Butler: Story = {
 export const Agent_Standard: Story = {
   name: "经纪人 - 标准",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.AGENT_CARD,
@@ -61,7 +61,7 @@ export const Agent_Standard: Story = {
 export const Agent_ManyTags: Story = {
   name: "经纪人 - 多标签",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.AGENT_CARD,
@@ -89,7 +89,7 @@ export const Agent_ManyTags: Story = {
 export const ExpertChat: Story = {
   name: "专家对话卡片",
   args: {
-    beiKeImCommonMsg: {
+    content: {
       imMsgType: 330,
       parsedMsgContent: createPayload({
         cardID: DisplayCardID.EXPERT_CHAT_CARD,
