@@ -1,0 +1,56 @@
+{
+  "name": "roomie-design",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/roomie-design.umd.cjs",
+  "module": "./dist/roomie-design.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/roomie-design.js",
+      "require": "./dist/roomie-design.umd.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./dist/style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "7.6.24",
+    "@storybook/addon-interactions": "7.6.24",
+    "@storybook/addon-links": "7.6.24",
+    "@storybook/addon-onboarding": "^1.0.11",
+    "@storybook/blocks": "7.6.24",
+    "@storybook/react": "7.6.24",
+    "@storybook/react-vite": "7.6.24",
+    "@storybook/test": "7.6.24",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "storybook": "7.6.24",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5",
+    "vite-plugin-dts": "^3.9.1"
+  }
+}
