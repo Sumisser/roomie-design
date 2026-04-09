@@ -12,11 +12,14 @@ specifiers:
   '@types/react': ^18.2.15
   '@types/react-dom': ^18.2.7
   '@vitejs/plugin-react': ^4.3.4
+  antd: ^6.3.5
   autoprefixer: ^10.4.20
   clsx: ^2.1.1
+  echarts: ^6.0.0
   postcss: ^8.4.47
   react: ^18.3.1
   react-dom: ^18.3.1
+  react-icons: ^5.6.0
   storybook: 7.6.24
   tailwind-merge: ^2.5.4
   tailwindcss: ^3.4.14
@@ -26,6 +29,7 @@ specifiers:
 
 dependencies:
   clsx: 2.1.1
+  react-icons: 5.6.0_react@18.3.1
   tailwind-merge: 2.6.1
 
 devDependencies:
@@ -40,7 +44,9 @@ devDependencies:
   '@types/react': 18.3.28
   '@types/react-dom': 18.3.7_@types+react@18.3.28
   '@vitejs/plugin-react': 4.7.0_vite@4.5.14
+  antd: 6.3.5_nnrd3gsncyragczmpvfhocinkq
   autoprefixer: 10.4.27_postcss@8.5.9
+  echarts: 6.0.0
   postcss: 8.5.9
   react: 18.3.1
   react-dom: 18.3.1_react@18.3.1
@@ -59,6 +65,80 @@ packages:
   /@alloc/quick-lru/5.2.0:
     resolution: {integrity: sha1-e/aLIMCjUPk2kV/K4G9Y4yAHzjA=}
     engines: {node: '>=10'}
+    dev: true
+
+  /@ant-design/colors/8.0.1:
+    resolution: {integrity: sha1-a1RE8qtAYcexqkvHdq2wI7AlMWE=}
+    dependencies:
+      '@ant-design/fast-color': 3.0.1
+    dev: true
+
+  /@ant-design/cssinjs-utils/2.1.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-pKV+At1+fDcyq38d9AbfmLVULRI=}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
+    dependencies:
+      '@ant-design/cssinjs': 2.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@babel/runtime': 7.29.2
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@ant-design/cssinjs/2.1.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-Ahnjev3ZVySLENo2b+uuHkAByVI=}
+    peerDependencies:
+      react: '>=16.0.0'
+      react-dom: '>=16.0.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@emotion/hash': 0.8.0
+      '@emotion/unitless': 0.7.5
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      csstype: 3.2.3
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+      stylis: 4.3.6
+    dev: true
+
+  /@ant-design/fast-color/3.0.1:
+    resolution: {integrity: sha1-/uVrlUJ8C1WyFsk9mn80c/MWFbU=}
+    engines: {node: '>=8.x'}
+    dev: true
+
+  /@ant-design/icons-svg/4.4.2:
+    resolution: {integrity: sha1-7Svn+02CrH4dRaVKWwbWzs+L5vY=}
+    dev: true
+
+  /@ant-design/icons/6.1.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-Bolj095E/3A03OMsnOw/99ND/ms=}
+    engines: {node: '>=8'}
+    peerDependencies:
+      react: '>=16.0.0'
+      react-dom: '>=16.0.0'
+    dependencies:
+      '@ant-design/colors': 8.0.1
+      '@ant-design/icons-svg': 4.4.2
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@ant-design/react-slick/2.0.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-LR2sRef8lAYDVffMIz6SyiRxM9w=}
+    peerDependencies:
+      react: ^0.14.0 || ^15.0.1 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^0.14.0 || ^15.0.1 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    dependencies:
+      '@babel/runtime': 7.29.2
+      clsx: 2.1.1
+      json2mq: 0.2.0
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+      throttle-debounce: 5.0.2
     dev: true
 
   /@aw-web-design/x-default-browser/1.4.126:
@@ -1262,6 +1342,14 @@ packages:
     engines: {node: '>=10.0.0'}
     dev: true
 
+  /@emotion/hash/0.8.0:
+    resolution: {integrity: sha1-u7/2iXj+/b5ozLUzvIy+HRr7VBM=}
+    dev: true
+
+  /@emotion/unitless/0.7.5:
+    resolution: {integrity: sha1-dyESkcGQCnALinjPr9oxYNdpSe0=}
+    dev: true
+
   /@emotion/use-insertion-effect-with-fallbacks/1.2.0_react@18.3.1:
     resolution: {integrity: sha1-ioy3e1kOCa/7lg9P8emonlMnOL8=}
     peerDependencies:
@@ -2444,6 +2532,591 @@ packages:
     resolution: {integrity: sha1-v459lHZxmW2i4w9JBOzjQ7xKiD8=}
     dependencies:
       '@babel/runtime': 7.29.2
+    dev: true
+
+  /@rc-component/async-validator/5.1.0:
+    resolution: {integrity: sha1-6B8x5nbZytxx5DELvxdJx6WIIpE=}
+    engines: {node: '>=14.x'}
+    dependencies:
+      '@babel/runtime': 7.29.2
+    dev: true
+
+  /@rc-component/cascader/1.14.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-dOH8pYyxT4919uS/HevZBTSq6nw=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/select': 1.6.15_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tree': 1.2.4_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/checkbox/2.0.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-kOCzDCduUHpauZQvYm/kVy9eT/k=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/collapse/1.2.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-9PBBwNDpcpi4Oq2Ekf3p/nWzrEg=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/color-picker/3.1.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-CgBBFFfml8+TIOlFdipLCPcZOPk=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@ant-design/fast-color': 3.0.1
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/context/2.0.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-iMelZa6Sw0p/AvM8NLFF5AOd7tA=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/dialog/1.8.4_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-4fBfMRU5hS9ApXF7w4dM4K9kxv8=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/portal': 2.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/drawer/1.4.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-6xOmVW+2e+KEBylciUAbAVSSJOA=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/portal': 2.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/dropdown/1.0.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-xgENrJ484NfPMFUjCD1Jncd5gZ4=}
+    peerDependencies:
+      react: '>=16.11.0'
+      react-dom: '>=16.11.0'
+    dependencies:
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/form/1.8.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-7VZTN6aeu2z6INGtDdWORDpxMTo=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/async-validator': 5.1.0
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/image/1.8.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-3QlKBpHE9KQfeLXo/D2JQC2Edgc=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/portal': 2.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/input-number/1.6.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-rgTh7mk5P8BHWIxjLnzm4Z+vYX8=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/mini-decimal': 1.1.3
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/input/1.1.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-X9tVdBwBKj+IR9e9JOMY7R0CzAU=}
+    peerDependencies:
+      react: '>=16.0.0'
+      react-dom: '>=16.0.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/mentions/1.6.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-j/yGBSrGiRuD7PF77/F8fVzSD5E=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/input': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/menu': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/textarea': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/menu/1.2.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-PsGv0gMLLz15F/VOuanW5dXR2Eo=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/overflow': 1.0.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/mini-decimal/1.1.3:
+    resolution: {integrity: sha1-Rh0M0qke/TySUDdj2MAGJVUtIR8=}
+    engines: {node: '>=8.x'}
+    dependencies:
+      '@babel/runtime': 7.29.2
+    dev: true
+
+  /@rc-component/motion/1.3.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-vZbg/RbunZjB2b4UGY8APjZ9j+s=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/mutate-observer/2.0.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-ePVKI7/3xishN9+2fgY8G+asBlI=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/notification/1.2.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-3Xx9UPHTIXv7x1vEYlniEgloVcU=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/overflow/1.0.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-reHMM2xmtF6xYx/frVnvhMj5Cok=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/pagination/1.2.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-Oper2o8Qd/UU4Dp0s7nHf55oSZo=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/picker/1.9.1_sdvdebtixfmmuwukpln4q6cby4:
+    resolution: {integrity: sha1-f/yx5NRlX+Lz1xJ3Ph06uc1cKlw=}
+    engines: {node: '>=12.x'}
+    peerDependencies:
+      date-fns: '>= 2.x'
+      dayjs: '>= 1.x'
+      luxon: '>= 3.x'
+      moment: '>= 2.x'
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    peerDependenciesMeta:
+      date-fns:
+        optional: true
+      dayjs:
+        optional: true
+      luxon:
+        optional: true
+      moment:
+        optional: true
+    dependencies:
+      '@rc-component/overflow': 1.0.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      dayjs: 1.11.20
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/portal/2.2.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-7ExsPeLNCfo85UXyQ5p+uEhSp7k=}
+    engines: {node: '>=12.x'}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/progress/1.0.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-mrpeJNPKc6YaRR/QQfXQPKiQfGI=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/qrcode/1.1.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-kJ8YG7mnRp0ypulsfzVHbUvZIAg=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/rate/1.0.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-g2w8C+ppBH9CNDg+LOarg6Au4mo=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/resize-observer/1.1.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-WJfmXX/tXG52jc/YvewYGjMJqY8=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/segmented/1.3.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-RvXj80YwokbgL+IP1QHtRI62TBc=}
+    peerDependencies:
+      react: '>=16.0.0'
+      react-dom: '>=16.0.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/select/1.6.15_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-3io8iwIINMq9YAtS3lc6MowGHu8=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '*'
+      react-dom: '*'
+    dependencies:
+      '@rc-component/overflow': 1.0.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/virtual-list': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/slider/1.0.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-qGnrCb40PPxYCyhgjtsLIwzrHwQ=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/steps/1.2.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-hEAylUDph8yu0lLgCJctC2NyPW8=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/switch/1.0.3_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-1u+ooXypw18IODIcHP4LmtuVRSM=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/table/1.9.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-d6SF+HHDpLGruzf4+50l+5fvtIE=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/context': 2.0.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/virtual-list': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/tabs/1.7.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-jnSsHOQsk3pk4H+5Gn92QFYN8Jo=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/dropdown': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/menu': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/textarea/1.1.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-Lapdy5l4QAQPuIkrDWAe8o2dHzc=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/input': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/tooltip/1.4.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-yM8VxncyGKWjYnFGfwbmY/mcKOc=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/tour/2.3.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-PEXdyrAs0YRvcH6Jk77s2d7iOo8=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/portal': 2.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/tree-select/1.8.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-SA6EIhvvvR+pOrIDRCPisGTkGYE=}
+    peerDependencies:
+      react: '*'
+      react-dom: '*'
+    dependencies:
+      '@rc-component/select': 1.6.15_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tree': 1.2.4_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/tree/1.2.4_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-y099gYEYs0R3Y+dNOoL7pkVMcxc=}
+    engines: {node: '>=10.x'}
+    peerDependencies:
+      react: '*'
+      react-dom: '*'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/virtual-list': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/trigger/3.9.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-1NLfFn6aztG/F2ctkQSjKXZj92Y=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/portal': 2.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/upload/1.1.0_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-y2NFh//fiopKJqJ5+sBpiftH9ZM=}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+    dev: true
+
+  /@rc-component/util/1.10.1_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-ITyEx36LIAEJVTDTsNxHxJw0/+M=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      is-mobile: 5.0.0
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+      react-is: 18.3.1
+    dev: true
+
+  /@rc-component/virtual-list/1.0.2_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-NWxGXeUirjg0cxgn2fsjEe0Jt+k=}
+    engines: {node: '>=8.x'}
+    peerDependencies:
+      react: '>=16.9.0'
+      react-dom: '>=16.9.0'
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
     dev: true
 
   /@rolldown/pluginutils/1.0.0-beta.27:
@@ -3794,6 +4467,68 @@ packages:
     engines: {node: '>=12'}
     dev: true
 
+  /antd/6.3.5_nnrd3gsncyragczmpvfhocinkq:
+    resolution: {integrity: sha1-PyMeJTBsQhOSXWR275wuwhz1O34=}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+    dependencies:
+      '@ant-design/colors': 8.0.1
+      '@ant-design/cssinjs': 2.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@ant-design/cssinjs-utils': 2.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@ant-design/fast-color': 3.0.1
+      '@ant-design/icons': 6.1.1_nnrd3gsncyragczmpvfhocinkq
+      '@ant-design/react-slick': 2.0.0_nnrd3gsncyragczmpvfhocinkq
+      '@babel/runtime': 7.29.2
+      '@rc-component/cascader': 1.14.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/checkbox': 2.0.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/collapse': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/color-picker': 3.1.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/dialog': 1.8.4_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/drawer': 1.4.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/dropdown': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/form': 1.8.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/image': 1.8.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/input': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/input-number': 1.6.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/mentions': 1.6.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/menu': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/motion': 1.3.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/mutate-observer': 2.0.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/notification': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/pagination': 1.2.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/picker': 1.9.1_sdvdebtixfmmuwukpln4q6cby4
+      '@rc-component/progress': 1.0.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/qrcode': 1.1.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/rate': 1.0.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/resize-observer': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/segmented': 1.3.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/select': 1.6.15_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/slider': 1.0.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/steps': 1.2.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/switch': 1.0.3_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/table': 1.9.1_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tabs': 1.7.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/textarea': 1.1.2_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tooltip': 1.4.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tour': 2.3.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tree': 1.2.4_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/tree-select': 1.8.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/trigger': 3.9.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/upload': 1.1.0_nnrd3gsncyragczmpvfhocinkq
+      '@rc-component/util': 1.10.1_nnrd3gsncyragczmpvfhocinkq
+      clsx: 2.1.1
+      dayjs: 1.11.20
+      react: 18.3.1
+      react-dom: 18.3.1_react@18.3.1
+      scroll-into-view-if-needed: 3.1.0
+      throttle-debounce: 5.0.2
+    transitivePeerDependencies:
+      - date-fns
+      - luxon
+      - moment
+    dev: true
+
   /any-promise/1.3.0:
     resolution: {integrity: sha1-q8av7tzqUugJzcA3au0845Y10X8=}
     dev: true
@@ -4246,7 +4981,6 @@ packages:
   /clsx/2.1.1:
     resolution: {integrity: sha1-7tOXyf2L2IK/sY3qtxAgSaLzKZk=}
     engines: {node: '>=6'}
-    dev: false
 
   /color-convert/2.0.1:
     resolution: {integrity: sha1-ctOmjVmMm9s68q0ehPIdiWq9TeM=}
@@ -4307,6 +5041,10 @@ packages:
       vary: 1.1.2
     transitivePeerDependencies:
       - supports-color
+    dev: true
+
+  /compute-scroll-into-view/3.1.1:
+    resolution: {integrity: sha1-AsM4bsUx+2qYgZZziOU+hWTz6ao=}
     dev: true
 
   /computeds/0.0.1:
@@ -4397,6 +5135,10 @@ packages:
 
   /csstype/3.2.3:
     resolution: {integrity: sha1-7EjA8+mT5QZIyG2lWeJhCZXPmJo=}
+    dev: true
+
+  /dayjs/1.11.20:
+    resolution: {integrity: sha1-iNkZ/WOdyZFBXaX0y28bZlCBGTg=}
     dev: true
 
   /de-indent/1.0.2:
@@ -4624,6 +5366,13 @@ packages:
 
   /eastasianwidth/0.2.0:
     resolution: {integrity: sha1-aWzi7Aqg5uqTo5f/zySqeEDIJ8s=}
+    dev: true
+
+  /echarts/6.0.0:
+    resolution: {integrity: sha1-KTWqd1HCgtGru/fXGdOXGZoVuec=}
+    dependencies:
+      tslib: 2.3.0
+      zrender: 6.0.0
     dev: true
 
   /ee-first/1.1.1:
@@ -5548,6 +6297,10 @@ packages:
     engines: {node: '>= 0.4'}
     dev: true
 
+  /is-mobile/5.0.0:
+    resolution: {integrity: sha1-Hgig7yw4pnv/hKUq9o1nvO9EUzM=}
+    dev: true
+
   /is-nan/1.3.2:
     resolution: {integrity: sha1-BDpUreoxdItVts1OCara+mm9nh0=}
     engines: {node: '>= 0.4'}
@@ -5785,7 +6538,6 @@ packages:
 
   /js-tokens/4.0.0:
     resolution: {integrity: sha1-GSA/tZmR35jjoocFDUZHzerzJJk=}
-    dev: true
 
   /js-yaml/3.14.2:
     resolution: {integrity: sha1-d0hc4d1/M8Bh/RsW7OojtV/LBLA=}
@@ -5841,6 +6593,12 @@ packages:
 
   /json-schema-traverse/0.4.1:
     resolution: {integrity: sha1-afaofZUTq4u4/mO9sJecRI5oRmA=}
+    dev: true
+
+  /json2mq/0.2.0:
+    resolution: {integrity: sha1-tje9O6nqvhIsg+lyBIOusQ0skEo=}
+    dependencies:
+      string-convert: 0.2.1
     dev: true
 
   /json5/2.2.3:
@@ -5953,7 +6711,6 @@ packages:
     hasBin: true
     dependencies:
       js-tokens: 4.0.0
-    dev: true
 
   /loupe/2.3.7:
     resolution: {integrity: sha1-bmm31Nt9OrQ2MoAT030cjDVAxpc=}
@@ -6904,6 +7661,14 @@ packages:
       react-is: 18.1.0
     dev: true
 
+  /react-icons/5.6.0_react@18.3.1:
+    resolution: {integrity: sha1-J7zErLyDbnYlSNdgQc+bn+9OODc=}
+    peerDependencies:
+      react: '*'
+    dependencies:
+      react: 18.3.1
+    dev: false
+
   /react-is/16.13.1:
     resolution: {integrity: sha1-eJcppNw23imZ3BVt1sHZwYzqVqQ=}
     dev: true
@@ -6986,7 +7751,6 @@ packages:
     engines: {node: '>=0.10.0'}
     dependencies:
       loose-envify: 1.4.0
-    dev: true
 
   /read-cache/1.0.0:
     resolution: {integrity: sha1-5mTvMRYRZsl1HNvo28+GtftY93Q=}
@@ -7222,6 +7986,12 @@ packages:
     resolution: {integrity: sha1-QUumSjsoKJLpRM8hCOzAeNEVzcM=}
     dependencies:
       loose-envify: 1.4.0
+    dev: true
+
+  /scroll-into-view-if-needed/3.1.0:
+    resolution: {integrity: sha1-+pUkUYx5m0Wi72u/+5K8rQKW0B8=}
+    dependencies:
+      compute-scroll-into-view: 3.1.1
     dev: true
 
   /semver/5.7.2:
@@ -7463,6 +8233,10 @@ packages:
     engines: {node: '>=0.6.19'}
     dev: true
 
+  /string-convert/0.2.1:
+    resolution: {integrity: sha1-aYLMMEn7tM2F+LJFaLnZvznu/5c=}
+    dev: true
+
   /string-width/4.2.3:
     resolution: {integrity: sha1-JpxxF9J7Ba0uU2gwqOyJXvnG0BA=}
     engines: {node: '>=8'}
@@ -7527,6 +8301,10 @@ packages:
   /strip-json-comments/3.1.1:
     resolution: {integrity: sha1-MfEoGzgyYwQ0gxwxDAHMzajL4AY=}
     engines: {node: '>=8'}
+    dev: true
+
+  /stylis/4.3.6:
+    resolution: {integrity: sha1-fHuXGRy08ZXwPsq31S95Au03gyA=}
     dev: true
 
   /sucrase/3.35.1:
@@ -7686,6 +8464,11 @@ packages:
       any-promise: 1.3.0
     dev: true
 
+  /throttle-debounce/5.0.2:
+    resolution: {integrity: sha1-7FVJ2E4FPwQ8n9Dypt2JL/hEVrE=}
+    engines: {node: '>=12.22'}
+    dev: true
+
   /through2/2.0.5:
     resolution: {integrity: sha1-AcHjnrMdB8t9A6lqcIIyYLIxMs0=}
     dependencies:
@@ -7749,6 +8532,10 @@ packages:
 
   /tslib/1.14.1:
     resolution: {integrity: sha1-zy04vcNKE0vK8QkcQfZhni9nLQA=}
+    dev: true
+
+  /tslib/2.3.0:
+    resolution: {integrity: sha1-gDuM2rPhK6WBpMpByIObuw2ssJ4=}
     dev: true
 
   /tslib/2.8.1:
@@ -8265,4 +9052,10 @@ packages:
       validator: 13.15.35
     optionalDependencies:
       commander: 9.5.0
+    dev: true
+
+  /zrender/6.0.0:
+    resolution: {integrity: sha1-lHB3vGnN6nRBNJhJJ/Ey83J/gHk=}
+    dependencies:
+      tslib: 2.3.0
     dev: true
